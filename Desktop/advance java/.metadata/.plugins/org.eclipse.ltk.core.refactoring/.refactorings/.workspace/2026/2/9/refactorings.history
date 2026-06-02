@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;employee_servlet_CURD&apos; to &apos;emp payroll&apos;" description="Rename resource &apos;employee_servlet_CURD&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="/employee_servlet_CURD" name="emp payroll" stamp="1772264708947" updateReferences="true"/>
+</session>

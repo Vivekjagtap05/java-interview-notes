@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;com.example.emp.package-info.java&apos; to &apos;EmployeeServlet.java&apos;&#x0D;&#x0A;- Original project: &apos;employee&apos;&#x0D;&#x0A;- Original element: &apos;com.example.emp.package-info.java&apos;&#x0D;&#x0A;- Renamed element: &apos;com.example.emp.EmployeeServlet.java&apos;" description="Rename compilation unit &apos;package-info.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src\/main\/java&lt;com.example.emp{package-info.java" name="EmployeeServlet.java" references="false" stamp="1771232003904" version="1.0"/>
+</session>
